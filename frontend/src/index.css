@@ -1,0 +1,97 @@
+body{
+    background-image: linear-gradient(black,white);
+    margin-bottom: 140px;
+}
+.mainContainer{
+    padding: 100px;
+    margin-left: 300px;
+    margin-right: 300px;
+    margin-top: 30px;
+}
+.secondaryContainer{
+    display: flex;
+    justify-content: center;
+    height: 50vh;
+    padding-top: 10px;
+}
+.listName{
+    color: rgb(85, 3, 85);
+    size:50px;
+    margin-left: 300px;
+    margin-right: 300px;
+    margin-top: 60px;
+}
+.title{
+    text-align: center;
+    font-style: italic;
+    font-family:fantasy;
+    color: rgb(255, 255, 255);
+    font-weight: 500px;
+    font-size: 50px;
+    text-decoration: underline;
+}
+
+.add_button{
+    padding: 8px;
+    margin-left: 10px ;
+    border-radius: 12px;
+    border-width: 4px;
+}
+.add_button:hover{
+    cursor: pointer;
+    box-shadow: 0px 4px 8px rgb(0, 0, 0);
+    opacity: 0.5;
+    transition: 100ms;
+    background-color: rgb(134, 127, 127);
+}
+
+.submit_button{
+    padding: 8px;
+    margin-left: 49px ;
+    border-radius: 12px;
+    margin-top: 15px;
+    border-width: 4px;
+}
+.submit_button:hover{
+    cursor: pointer;
+    box-shadow: 0px 4px 8px rgb(0, 0, 0);
+    opacity: 0.5;
+    transition: 100ms;
+    background-color: rgb(134, 127, 127);
+}
+.name_box{
+    padding: 12px;
+    border-radius: 12px;
+    border-width: 4px;
+}
+.name_box:hover{
+    cursor: pointer;
+    box-shadow: 0px 4px 8px rgb(0, 0, 0);
+    opacity: 0.5;
+    transition: 100ms;
+    background-color: rgb(134, 127, 127);
+}
+.task_box{
+    padding: 12px;
+    border-radius: 12px;
+    border-width: 4px;
+}
+.task_box:hover{
+    cursor: pointer;
+    box-shadow: 0px 4px 8px rgb(0, 0, 0);
+    transition: 100ms;
+    opacity: 0.5;
+    background-color: rgb(134, 127, 127);
+}
+
+.example{
+    font-size: 25px;
+    font-family: fantasy;
+    color: rgb(255, 255, 255);
+    font-weight: 800px;
+    text-decoration: underline;
+}
+.popup{
+    color: rgb(231, 255, 113);
+    text-shadow: 0px 4px 8px white;
+}
